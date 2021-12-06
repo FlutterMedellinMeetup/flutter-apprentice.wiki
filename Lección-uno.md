@@ -1,4 +1,4 @@
-#Aprendizajes principales
+# Aprendizajes principales
 
 * Flutter es un conjunto de herramientas de desarrollo de software de Google para crear aplicaciones multiplataforma utilizando el lenguaje de programación Dart.
 * Con Flutter, puedes crear una aplicación de alta calidad que tiene un rendimiento y se ve genial, muy rápidamente.
